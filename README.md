@@ -1,0 +1,1 @@
+This is the first homework I submitted for BRSP Program which I tried to summeried the transcriptomics paper. The title of the paper is Transcriptomic Analysis of the Effect of Glabridin on Biofilm Formation in Staphylococcus Aureus. DOI: https://doi.org/10.1089/fpd.2024.0038
